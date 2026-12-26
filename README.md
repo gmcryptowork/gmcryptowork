@@ -11,7 +11,7 @@ We are a small team building crypto dapps and entering hackathons. The projects 
   <a href="https://t.me/gmcryptowork"><img src="img/btn-telegram.png" alt="Telegram" height="44"></a>
 </p>
 
-**Now brewing:** the GM Crypto! app, a daily page for crypto people.
+**Live now:** the [GM Crypto! app](https://gmcrypto.work), a daily page for crypto people.
 
 **How we work**
 
